@@ -7,9 +7,8 @@ metadata:
   version: 0.2.0
   displayName: MongoDB
   description: |
-    Document database. Single instance with authentication and persistence on
-    a volume. Good for development, staging, and small production workloads.
-    No replica set, so no failover and no transactions across documents.
+    Document database. Single-node setup with authentication and persistence
+    on a volume. Reachable from your apps on your organization's network.
   category: database
   tags: [mongodb, nosql, document, json, database]
   logo: ./logo.svg

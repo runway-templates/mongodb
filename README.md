@@ -3,8 +3,7 @@
 [MongoDB](https://www.mongodb.com) template for Runway. Document database
 with authentication and persistence on a volume.
 
-Single instance: no replica set, so no failover and no multi-document
-transactions.
+Single-node setup (standalone).
 
 > [!TIP]
 > Found a problem, or have an idea for this template?
