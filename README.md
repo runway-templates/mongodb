@@ -32,7 +32,7 @@ runway app show --app=my-mongodb
 
 | Input | Default | Notes |
 | --- | --- | --- |
-| `image_tag` | `8.0` | `8.0`/`8.3` supported to Oct 2029, `7.0` to Aug 2027 |
+| `image_tag` | `8.0` | `9.0` supported to Oct 2031, `8.0`/`8.3` to Oct 2029, `7.0` to Aug 2027 |
 | `database_name` | `app` | Created on first write, not at startup |
 | `username` | `app` | Root user in the `admin` database |
 
